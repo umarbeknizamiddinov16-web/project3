@@ -1,3 +1,4 @@
+
 import { getProperties } from "@/lib/sanity";
 import PropertyCard from "@/components/property-card";
 
